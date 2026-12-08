@@ -105,7 +105,7 @@
       "savedAt": "2026-11-25T06:32:40.867Z"
     },
     {
-      "id": 1796730414764,
+      "id": 1796735809447,
       "invNumber": "INV/SJM/2026/11/401",
       "invDate": "2026-11-23",
       "invDueDate": "2026-12-07",
@@ -120,8 +120,8 @@
       "enablePpn": true,
       "ppnRate": 12,
       "enablePph": true,
-      "pphRate": 2,
-      "pphLabel": "PPh Pasal 23",
+      "pphRate": 0.5,
+      "pphLabel": "PPh Pasal 22",
       "pphMode": "deduct",
       "invNotes": "",
       "items": [
@@ -161,9 +161,9 @@
           "price": 50000
         }
       ],
-      "grandTotal": 2184910,
-      "sellerNetReceived": 1964415,
-      "updatedAt": "2026-12-08T11:46:54.764Z"
+      "grandTotal": 2214977,
+      "sellerNetReceived": 1994482,
+      "updatedAt": "2026-12-08T13:16:49.447Z"
     }
   ]
 }
