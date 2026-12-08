@@ -1,5 +1,4 @@
 {
-  "cvId": "sjm",
   "settings": {
     "compName": "CV. SRIKANDI JAYA MANDIRI",
     "compTagline": "AMANAH DAN BAROKAH",
@@ -106,17 +105,20 @@
       "savedAt": "2026-11-25T06:32:40.867Z"
     },
     {
-      "id": "inv_1795492064812",
+      "id": 1796730414764,
       "invNumber": "INV/SJM/2026/11/401",
       "invDate": "2026-11-23",
       "invDueDate": "2026-12-07",
+      "showCompNpwp": true,
       "clientName": "SD MOJO SURAKARTA",
       "clientContact": "BUDI RINANTO, S.Pd., M.Pd. (0271)2932784",
       "clientNpwp": "",
       "clientAddress": "Jl. Sungai Serang  RT 03/ 03 Mojo Pasarkliwon Surakarta 57117",
       "taxPriceMode": "include",
+      "coretaxKodeTransaksi": "02",
+      "ppnRegulationMode": "pmk131_non_luxury",
       "enablePpn": true,
-      "ppnRate": 11,
+      "ppnRate": 12,
       "enablePph": true,
       "pphRate": 2,
       "pphLabel": "PPh Pasal 23",
@@ -159,9 +161,9 @@
           "price": 50000
         }
       ],
-      "grandTotal": 2225000,
-      "savedAt": "2026-11-24T03:47:44.812Z"
+      "grandTotal": 2184910,
+      "sellerNetReceived": 1964415,
+      "updatedAt": "2026-12-08T11:46:54.764Z"
     }
-  ],
-  "updatedAt": "2026-11-27T03:16:38.752Z"
+  ]
 }
