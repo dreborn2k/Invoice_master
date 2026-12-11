@@ -18,11 +18,11 @@
   },
   "invoiceHistory": [
     {
-      "id": 1796955193135,
+      "id": 1796955494105,
       "invNumber": "INV/SJM/2026/12/001",
       "invDate": "2026-12-11",
       "invDueDate": "2026-12-25",
-      "showCompNpwp": true,
+      "showCompNpwp": false,
       "clientName": "SMK WARGA SURAKARTA",
       "clientContact": "BP. SARJOKO / BP. ARIF BUDI",
       "clientNpwp": "012459202526000",
@@ -160,7 +160,7 @@
       ],
       "grandTotal": 4792000,
       "sellerNetReceived": 4317117,
-      "updatedAt": "2026-12-11T02:13:13.135Z"
+      "updatedAt": "2026-12-11T02:18:14.105Z"
     },
     {
       "id": "inv_1795745423415",
