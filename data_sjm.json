@@ -18,6 +18,151 @@
   },
   "invoiceHistory": [
     {
+      "id": 1796955190634,
+      "invNumber": "INV/SJM/2026/12/001",
+      "invDate": "2026-12-11",
+      "invDueDate": "2026-12-25",
+      "showCompNpwp": true,
+      "clientName": "SMK WARGA SURAKARTA",
+      "clientContact": "BP. SARJOKO / BP. ARIF BUDI",
+      "clientNpwp": "012459202526000",
+      "clientAddress": "Jl. Kolonel Sutarto No.81, Jebres, Kec. Jebres, Kota Surakarta, Jawa Tengah 57126",
+      "taxPriceMode": "include",
+      "coretaxKodeTransaksi": "04",
+      "ppnRegulationMode": "pmk131_non_luxury",
+      "enablePpn": true,
+      "ppnRate": 12,
+      "enablePph": false,
+      "pphRate": 0.5,
+      "pphLabel": "PPh Pasal 22",
+      "pphMode": "deduct",
+      "invNotes": "",
+      "items": [
+        {
+          "id": 1796954719318,
+          "name": "Manifold block 3 baris",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 104000
+        },
+        {
+          "id": 1796954657518,
+          "name": "Pneumatic silencer",
+          "qty": 2,
+          "unit": "Pcs",
+          "price": 13000
+        },
+        {
+          "id": 1796954622849,
+          "name": "Tower lamp 3 warna",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 648000
+        },
+        {
+          "id": 1796954590071,
+          "name": "Cable duct",
+          "qty": 1,
+          "unit": "Set",
+          "price": 78000
+        },
+        {
+          "id": 1796954559777,
+          "name": "Wiring Cable",
+          "qty": 1,
+          "unit": "Set",
+          "price": 350000
+        },
+        {
+          "id": 1796954538600,
+          "name": "Workpiece",
+          "qty": 1,
+          "unit": "Set",
+          "price": 195000
+        },
+        {
+          "id": 1796954512015,
+          "name": "Control box 3 hole 22 mm",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 130000
+        },
+        {
+          "id": 1796954469799,
+          "name": "Switch key 22 mm",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 52000
+        },
+        {
+          "id": 1796954442690,
+          "name": "Push button 22 mm",
+          "qty": 2,
+          "unit": "Pcs",
+          "price": 52000
+        },
+        {
+          "id": 1796954407051,
+          "name": "Fiber opt Amplifier sensor",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 518000
+        },
+        {
+          "id": 1796954347699,
+          "name": "Optical fiber opt cable",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 389000
+        },
+        {
+          "id": 1796954296406,
+          "name": "Power dan terminal Acc.l",
+          "qty": 1,
+          "unit": "Set",
+          "price": 518000
+        },
+        {
+          "id": 1796954269833,
+          "name": "Sensor reed switch",
+          "qty": 4,
+          "unit": "Pcs",
+          "price": 130000
+        },
+        {
+          "id": 1796954221392,
+          "name": "Air service Pn. Regulator",
+          "qty": 1,
+          "unit": "Set",
+          "price": 234000
+        },
+        {
+          "id": 1796954158649,
+          "name": "Fitting include flow controll",
+          "qty": 1,
+          "unit": "Set",
+          "price": 226000
+        },
+        {
+          "id": 1796954089297,
+          "name": "Double solenoid valve 24vdc",
+          "qty": 2,
+          "unit": "Pcs",
+          "price": 259000
+        },
+        {
+          "id": 1796953751785,
+          "name": "Single solenoid valve 24vdc",
+          "qty": 1,
+          "unit": "Pcs",
+          "price": 182000
+        }
+      ],
+      "grandTotal": 4792000,
+      "sellerNetReceived": 4317117,
+      "updatedAt": "2026-12-11T02:13:10.635Z"
+    },
+    {
       "id": "inv_1795745423415",
       "invNumber": "INV/SJM/2026/11/403",
       "invDate": "2026-11-27",
