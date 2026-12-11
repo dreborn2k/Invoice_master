@@ -1,6 +1,13 @@
 {
   "clientsDb": [
     {
+      "id": "1796953993550",
+      "name": "SMK WARGA SURAKARTA",
+      "contact": "BP. SARJOKO / BP. ARIF BUDI",
+      "npwp": "012459202526000",
+      "address": "Jl. Kolonel Sutarto No.81, Jebres, Kec. Jebres, Kota Surakarta, Jawa Tengah 57126"
+    },
+    {
       "id": "cli_1795745313735",
       "name": "SD Negeri Bakipandeyan 02",
       "contact": "Ibu Salamah +62 856-4759-1846",
